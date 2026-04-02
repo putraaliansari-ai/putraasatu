@@ -1,0 +1,107 @@
+ /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0f7fa;
+}
+
+/* HEADER */
+header {
+    background-color: #b636dd;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #a739da;
+    padding: 10px;
+    text-align: center;
+}
+
+/* LINK NAV */
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+/* PERUBAHAN SESUAI TUGAS */
+.home {
+    color: rgba(255, 255, 255, 0.973);
+}
+
+.profile {
+    text-decoration: underline;
+}
+
+.berita {
+    font-weight: bold;
+}
+
+.kontak {
+    font-size: 20px;
+}
+
+/* DROPDOWN */
+.dropdown {
+    display: inline-block;
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 150px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+}
+
+/* KIRI */
+.left {
+    width: 20%;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+/* TENGAH */
+.content {
+    width: 60%;
+    background-color: white;
+    padding: 20px;
+}
+
+/* KANAN */
+.right {
+    width: 20%;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #9c8eb1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
